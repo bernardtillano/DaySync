@@ -1,0 +1,62 @@
+/* DaySync — global styles and theme tokens.
+   Theme is driven by CSS variables on :root and overridden under
+   .theme-dark.  Components reference var(--bg), var(--ink), etc.,
+   so flipping a single class on <body> recolors the whole app. */
+
+:root {
+  --bg: #f7f7f5;
+  --surface: #ffffff;
+  --surface-muted: #f1f1ee;
+  --border: #e3e3df;
+  --ink: #1d1d1f;
+  --ink-muted: #6b6b6b;
+  --accent: #1a73e8;
+  --danger: #c0392b;
+  --success: #0b8043;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 4px 12px rgba(0, 0, 0, 0.04);
+  --radius: 14px;
+  --radius-sm: 8px;
+
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  color: var(--ink);
+}
+
+.theme-dark {
+  --bg: #15171c;
+  --surface: #1d2027;
+  --surface-muted: #262932;
+  --border: #2f333d;
+  --ink: #f3f4f6;
+  --ink-muted: #9aa0aa;
+  --accent: #4d9bff;
+  --danger: #ff6b6b;
+  --success: #40c879;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  font-family: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--accent);
+}

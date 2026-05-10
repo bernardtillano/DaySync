@@ -1,0 +1,10 @@
+.env
+*.db
+*.sqlite
+*.sqlite3
+calendar_token.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+instance/
